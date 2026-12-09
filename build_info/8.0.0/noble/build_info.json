@@ -20,6 +20,8 @@
         "linux/amd64",
         "linux/amd64",
         "linux/amd64",
+        "linux/amd64",
+        "linux/arm64",
         "linux/arm64",
         "linux/arm64",
         "linux/arm64",
@@ -89,6 +91,10 @@
                 "platform": "linux/amd64"
             },
             {
+                "digest": "sha256:72a51205e88be11dd16c77a37b9a491ee9b5a0432dccb1968d2e020b8a360412",
+                "platform": "linux/amd64"
+            },
+            {
                 "digest": "sha256:5815b078273075ed210b35e67063ac7dc8e34c62c35ca5c845c4f73d568c5b2b",
                 "platform": "linux/arm64"
             },
@@ -139,8 +145,12 @@
             {
                 "digest": "sha256:a3ac8f9baa34aac4961d63eb0577172c19ee285569f41988a0e72f541763ba92",
                 "platform": "linux/arm64"
+            },
+            {
+                "digest": "sha256:5a393d19c65e393048f1f2c7721f0f035322723980e88a9651bb5bc6d101e592",
+                "platform": "linux/arm64"
             }
         ]
     },
-    "last_updated": "2026-12-03T04:39:51.486393+00:00"
+    "last_updated": "2026-12-09T18:43:08.622684+00:00"
 }
